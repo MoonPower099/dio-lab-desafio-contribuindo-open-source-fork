@@ -1,5 +1,9 @@
-Descrição do Aluno - Front End na DIO
+Olá! 👋 Sou Lucas Saramento Brandão, atualmente cursando Engenharia de Software e com grande interesse em me tornar um Full-Stack Developer. Estou sempre buscando aprender novas tecnologias e aperfeiçoar minhas habilidades para criar soluções de software de alta qualidade.
 
-Aluno da Digital Innovation One (DIO) focado em Front End. Está estudando HTML, CSS, JavaScript e React para criar interfaces web funcionais e responsivas. Busca aplicar o que aprende na prática, entendendo conceitos básicos de desenvolvimento e usabilidade.
+💻 Linguagens de Programação e Banco de Dados
+Desenvolvo aplicações utilizando as seguintes tecnologias:
 
 [![My Skills](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
+
+📫 Vamos Conectar!
+https://www.linkedin.com/in/lucas-saramento-brand%C3%A3o-a25118353/
